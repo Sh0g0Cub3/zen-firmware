@@ -50,7 +50,8 @@
         device = <&left_trackball_pmw3610_split>;
         status = "okay";
         input-processors =
-            <&zip_xy_transform (INPUT_TRANSFORM_XY_SWAP | INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>;
+            <&zip_xy_transform (INPUT_TRANSFORM_XY_SWAP | INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
+            <&zip_temp_layer 1 600000>;
 
         scroller {
             layers = <2>;
@@ -75,7 +76,8 @@
         device = <&left_trackball_paw3222_split>;
         status = "okay";
         input-processors =
-            <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>;
+            <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
+            <&zip_temp_layer 1 600000>;
 
         scroller {
             layers = <2>;
@@ -93,7 +95,8 @@
         device = <&left_trackpad_split>;
         status = "okay";
         input-processors =
-            <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>;
+            <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
+            <&zip_temp_layer 1 600000>;
 
         scroller {
             layers = <2>;

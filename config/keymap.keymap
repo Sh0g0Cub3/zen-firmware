@@ -168,3 +168,9 @@
         };
     };
 };
+
+/* Auto mouse layer: keys other than these (L1 modifiers, clicks, scroll) end it. */
+&zip_temp_layer {
+    require-prior-idle-ms = <300>;
+    excluded-positions = <12 13 14 15 33 34 35>;
+};
