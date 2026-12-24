@@ -89,10 +89,10 @@
         layer_2 {
             display-name = "Sym";
             bindings = <
-&none  &none           &en HASH  &kp DOLLAR     &kp PRCNT             &kp CARET                            &kp ASTRK  &kp PLUS   &kp N7  &kp N8   &kp N9     &none
-&none  &kp UNDERSCORE  &kp SQT   &kp DQT        &en LEFT_PARENTHESIS  &en RIGHT_PARENTHESIS                &kp SLASH  &kp MINUS  &kp N4  &kp N5   &kp N6     &kp COLON
-&none  &none           &kp EXCL  &kp AMPERSAND  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &none  &none  &kp TILDE  &kp EQUAL  &kp N1  &kp N2   &kp N3     &kp SLASH
-&none  &none           &none     &none          &kp LEFT_BRACE        &kp RIGHT_BRACE        &none  &none                        &kp N0  &kp DOT  &kp COMMA  &kp BSPC
+&none  &en GRAVE       &en HASH  &kp DOLLAR        &kp PRCNT             &kp CARET                            &kp ASTRK  &kp PLUS   &kp N7  &kp N8   &kp N9     &kp N0
+&none  &kp UNDERSCORE  &kp SQT   &kp DQT           &en LEFT_PARENTHESIS  &en RIGHT_PARENTHESIS                &kp SLASH  &kp MINUS  &kp N4  &kp N5   &kp N6     &kp COLON
+&none  &none           &kp EXCL  &kp AMPERSAND     &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &none  &none  &kp TILDE  &kp EQUAL  &kp N1  &kp N2   &kp N3     &kp SLASH
+&none  &none           &kp LALT  &kp LEFT_COMMAND  &kp LEFT_BRACE        &kp RIGHT_BRACE        &none  &none                        &none   &kp DOT  &kp COMMA  &kp BSPC
             >;
         };
 
