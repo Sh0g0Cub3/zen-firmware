@@ -37,9 +37,46 @@
             key-positions = <18 19>;
             layers = <0>;
         };
+
+        ime_kana {
+            bindings = <&to_kana>;
+            key-positions = <19 20>;
+            layers = <0 1>;
+        };
+
+        ime_eisu {
+            bindings = <&to_eisu>;
+            key-positions = <15 16>;
+            layers = <0 1>;
+        };
+    };
+
+    behaviors {
+        layer_off: layer_off {
+            compatible = "zmk,behavior-toggle-layer";
+            #binding-cells = <1>;
+            toggle-mode = "off";
+        };
     };
 
     macros {
+        /* Leave the auto mouse layer (L1), then switch the input source. */
+        to_kana: to_kana {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <30>;
+            bindings = <&macro_tap &layer_off 1 &kp LANG1>;
+        };
+
+        to_eisu: to_eisu {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <10>;
+            tap-ms = <30>;
+            bindings = <&macro_tap &layer_off 1 &kp LANG2>;
+        };
+
         en: en_kp {
             compatible = "zmk,behavior-macro-one-param";
             #binding-cells = <1>;
