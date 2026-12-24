@@ -89,20 +89,20 @@
         layer_2 {
             display-name = "Sym";
             bindings = <
-&none  &en GRAVE       &en HASH  &kp DOLLAR        &kp PRCNT             &kp CARET                            &kp ASTRK  &kp PLUS   &kp N7  &kp N8   &kp N9     &kp N0
-&none  &kp UNDERSCORE  &kp SQT   &kp DQT           &en LEFT_PARENTHESIS  &en RIGHT_PARENTHESIS                &kp SLASH  &kp MINUS  &kp N4  &kp N5   &kp N6     &kp COLON
-&none  &none           &kp EXCL  &kp AMPERSAND     &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &none  &none  &kp TILDE  &kp EQUAL  &kp N1  &kp N2   &kp N3     &kp SLASH
-&none  &none           &kp LALT  &kp LEFT_COMMAND  &kp LEFT_BRACE        &kp RIGHT_BRACE        &none  &none                        &none   &kp DOT  &kp COMMA  &kp BSPC
+&none      &en GRAVE       &en HASH  &kp DOLLAR        &kp PRCNT             &kp CARET                            &kp ASTRK  &kp PLUS   &kp N7  &kp N8   &kp N9     &kp N0
+&none      &kp UNDERSCORE  &kp SQT   &kp DQT           &en LEFT_PARENTHESIS  &en RIGHT_PARENTHESIS                &kp SLASH  &kp MINUS  &kp N4  &kp N5   &kp N6     &kp COLON
+&kp LSHFT  &none           &kp EXCL  &kp AMPERSAND     &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &none  &none  &kp TILDE  &kp EQUAL  &kp N1  &kp N2   &kp N3     &kp SLASH
+&none      &none           &kp LALT  &kp LEFT_COMMAND  &kp LEFT_BRACE        &kp RIGHT_BRACE        &none  &none                        &none   &kp DOT  &kp COMMA  &kp BSPC
             >;
         };
 
         layer_3 {
             display-name = "Fn";
             bindings = <
-&none  &kp F1   &kp F2   &kp F3  &kp F4  &kp F5                          &none  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
-&none  &kp F6   &kp F7   &kp F8  &kp F9  &kp F10                         &none  &out OUT_USB  &out OUT_BLE  &bt BT_NXT    &none         &none
-&none  &kp F11  &kp F12  &none   &none   &none    &bt BT_CLR_ALL  &none  &none  &none         &none         &none         &none         &none
-&none  &none    &none    &none   &none   &none    &none           &none                       &none         &none         &none         &none
+&none  &kp F1   &kp F2   &kp F3  &kp F4  &kp F5                          &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &none
+&none  &kp F6   &kp F7   &kp F8  &kp F9  &kp F10                         &none         &out OUT_USB  &out OUT_BLE  &bt BT_NXT    &none         &none
+&none  &kp F11  &kp F12  &none   &none   &none    &bt BT_CLR_ALL  &none  &none         &none         &none         &none         &none         &none
+&none  &none    &none    &none   &none   &none    &none           &none                              &none         &none         &none         &none
             >;
         };
 
