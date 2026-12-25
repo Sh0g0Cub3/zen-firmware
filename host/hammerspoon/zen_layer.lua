@@ -31,6 +31,9 @@ M.colors = {
     [6] = { hex = "#64D2FF" }, -- 水色
 }
 
+-- メニューバー表示の固定幅 (pt)。最長の "Shortcut" が約 52pt。
+M.menuWidth = 56
+
 -- HUD を出さないレイヤー番号。0 (BASE) は常に出さない。
 -- 例: トラックボールで頻繁に切り替わる自動マウスレイヤーを外す -> { [1] = true }
 M.hudIgnore = {}
@@ -101,16 +104,25 @@ local function showHud(text)
     hud:show()
 end
 
+-- 文字数で幅が変わると隣のアイコンが動くため、固定幅の画像に描画して表示する
 local function setTitle(text, color)
     if not menu then return end
-    if color then
-        menu:setTitle(hs.styledtext.new(text, {
-            color = color,
-            font = hs.styledtext.defaultFonts.menuBar,
-        }))
-    else
-        menu:setTitle(text)
-    end
+    local h, textHeight = 22, 16
+    local styled = hs.styledtext.new(text, {
+        font = hs.styledtext.defaultFonts.menuBar,
+        color = color or { white = 0 },
+        paragraphStyle = { alignment = "center" },
+    })
+    local canvas = hs.canvas.new({ x = 0, y = 0, w = M.menuWidth, h = h })
+    canvas[1] = {
+        type = "text",
+        text = styled,
+        frame = { x = 0, y = (h - textHeight) / 2, w = M.menuWidth, h = textHeight },
+    }
+    local image = canvas:imageFromCanvas()
+    canvas:delete()
+    -- 色なしは template 画像にして、ライト / ダークモードに追従させる
+    menu:setIcon(image, color == nil)
 end
 
 local function onMessage(msg)
