@@ -16,6 +16,26 @@
             <&scroll_scaler 1 28>;
         process-next;
     };
+
+    /*
+     * Ball gestures (sets are defined in keymap.keymap). Without process-next
+     * the default processors are skipped, so the axes are corrected here.
+     * L5 goes last: it stays active under L6 and L7, and the first match wins.
+     */
+    gesture_window {
+        layers = <6>;
+        input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>, <&zip_gesture_window>;
+    };
+
+    gesture_hl {
+        layers = <7>;
+        input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>, <&zip_gesture_hl>;
+    };
+
+    gesture_history {
+        layers = <5>;
+        input-processors = <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>, <&zip_gesture_history>;
+    };
 };
 
 &zen_transform {

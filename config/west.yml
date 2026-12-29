@@ -43,6 +43,10 @@ manifest:
     - name: zmk-scroll-snap
       remote: kot149
       revision: v1
+    # Ball gestures on L5-L7.
+    - name: zmk-mouse-gesture
+      remote: kot149
+      revision: v1
     # Raw HID transport for src/layer_report.c. Pinned: main moves.
     - name: zmk-raw-hid
       remote: zzeneg

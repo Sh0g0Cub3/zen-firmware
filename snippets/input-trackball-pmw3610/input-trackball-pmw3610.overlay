@@ -53,4 +53,20 @@
         input-processors = <&zip_xy_scaler 5 3>;
         process-next;
     };
+
+    /* Same gestures as zen_right.overlay, with this sensor's axes. */
+    gesture_window {
+        layers = <6>;
+        input-processors = <&zip_xy_transform (INPUT_TRANSFORM_XY_SWAP)>, <&zip_gesture_window>;
+    };
+
+    gesture_hl {
+        layers = <7>;
+        input-processors = <&zip_xy_transform (INPUT_TRANSFORM_XY_SWAP)>, <&zip_gesture_hl>;
+    };
+
+    gesture_history {
+        layers = <5>;
+        input-processors = <&zip_xy_transform (INPUT_TRANSFORM_XY_SWAP)>, <&zip_gesture_history>;
+    };
 };
